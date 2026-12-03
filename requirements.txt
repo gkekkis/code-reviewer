@@ -624,9 +624,9 @@ langchain-core==1.6.9 \
     #   langgraph-checkpoint
     #   langgraph-prebuilt
     #   langgraph-sdk
-langchain-openai==1.7.0 \
-    --hash=sha256:7df2db16d32320ba563b7e4291a71ec6bf7b0ea8a5369ed2a0501d74928ea6d0 \
-    --hash=sha256:a4d319385019c010c579b39e8951e4d5ededeacf94cd9c79162f4cb7ecba50fb
+langchain-openai==1.8.5 \
+    --hash=sha256:53f2612f61290edc115712a887e384dac9984783689d2e2b4ca7fbc75c1e0e64 \
+    --hash=sha256:e5bc9d1da58231496caf2e09c42c5ed21ddc8bb4e2427300c8e8a7b1a8372bf1
     # via code-reviewer
 langchain-protocol==0.0.19 \
     --hash=sha256:4cdf879a492a35980fd859ae792d3c65458ccaae504e183c9a10d7eac1f0720f \
